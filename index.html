@@ -5,9 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Quản lý công việc</title>
-<meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbzWIY_vgcpwkJccRTtYveV9q8hrGzRmA1uQ1owmT2NGtSnmfZu8vo6fMCr5a4QxZWu9/exec">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="QL Công việc">
+<style>body{font-family:system-ui,sans-serif;text-align:center;max-width:420px;margin:0 auto;padding:24px}li{text-align:left;margin:8px 0}img{border-radius:20px;border:1px solid #ddd}</style>
 </head>
 <body>
-<p>Đang mở ứng dụng… <a href="https://script.google.com/macros/s/AKfycbzWIY_vgcpwkJccRTtYveV9q8hrGzRmA1uQ1owmT2NGtSnmfZu8vo6fMCr5a4QxZWu9/exec">Bấm vào đây nếu trang không tự chuyển</a>.</p>
+<div id="caidat" hidden>
+  <img src="icon-192.png" width="96" height="96" alt="Logo Điện lực">
+  <h2>Thêm vào màn hình chính</h2>
+  <ol>
+    <li><b>iPhone (Safari):</b> bấm nút Chia sẻ, chọn "Thêm vào MH chính".</li>
+    <li><b>Android (Chrome):</b> bấm ⋮, chọn "Thêm vào màn hình chính".</li>
+  </ol>
+</div>
+<p><a id="mo" href="https://script.google.com/macros/s/AKfycbzWIY_vgcpwkJccRTtYveV9q8hrGzRmA1uQ1owmT2NGtSnmfZu8vo6fMCr5a4QxZWu9/exec">Mở ứng dụng</a></p>
+<script>
+// ?caidat: ở lại trang để thêm biểu tượng; mở từ biểu tượng thì chuyển thẳng vào app
+var standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+if (location.search === '?caidat' && !standalone) document.getElementById('caidat').hidden = false;
+else location.replace(document.getElementById('mo').href);
+</script>
 </body>
 </html>
